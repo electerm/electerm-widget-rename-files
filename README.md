@@ -1,6 +1,6 @@
 # File Renamer — an electerm widget
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Batch rename the files of a folder, **preview first**. Config mode (no HTML): electerm draws the form and the result table; `main.js` only computes names.
 
