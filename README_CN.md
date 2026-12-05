@@ -1,6 +1,6 @@
 # File Renamer — electerm 自定义 widget
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 批量重命名一个文件夹里的文件，**先预览再执行**。config 模式（没有 HTML）：表单和结果表都由 electerm 画，`main.js` 只算名字。
 
